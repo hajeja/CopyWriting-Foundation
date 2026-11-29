@@ -2,11 +2,11 @@
   "schemaVersion": "1.0",
   "config": {
     "name": "Astro Copy System",
-    "version": "0.3.1-pilot-draft",
+    "version": "0.3.1-pilot-approved",
     "sourceVersion": "0.3.0-pilot-draft",
-    "baseline": "BPI Supplier guideline review, 23 Oct 2026; partial visible decisions",
-    "status": "working baseline — not final policy",
-    "migrationNotes": "Canonical domain is supplier; code should normalize legacy vendor selection to supplier. Do not duplicate domain knowledge. The specific rejected guideline must be confirmed from the final annotated review sheet before release. Supplier domain terminology is now fixed by user decision: Supplier is mandatory for user-facing copy regardless of target audience; Vendor/Seller are detected as terminology issues."
+    "baseline": "BPI Supplier guideline review, 23 Oct 2026; all nine Supplier guidelines enabled for internal pilot by user decision on 29 Nov 2026 after BPI discussion.",
+    "status": "approved for internal pilot by user; not formal BPI policy",
+    "migrationNotes": "Canonical domain is supplier; code should normalize legacy vendor selection to supplier. Do not duplicate domain knowledge. Historical BPI notes mention one rejected guideline without identifying the row; all nine current guidelines are enabled by user decision for internal pilot. Verify the historical rejection mapping and any disputed rule before formal BPI sign-off or broader release. Supplier domain terminology is now fixed by user decision: Supplier is mandatory for user-facing copy regardless of target audience; Vendor/Seller are detected as terminology issues."
   },
   "global": {
     "principles": [
@@ -114,7 +114,7 @@
     "supplier": {
       "label": "Supplier",
       "audience": "External Supplier-facing product experiences; not automatically internal Admin flows.",
-      "status": "working baseline pending broader Supplier pilot",
+      "status": "all nine Supplier guidelines approved for internal pilot by user after BPI discussion; not formal BPI policy",
       "reviewPolicy": {
         "activeWhen": "enabledForPilot = true AND reviewStatus = approved",
         "hold": "Do not treat hold, rejected or pending_confirmation guidelines as binding instructions.",
@@ -129,7 +129,8 @@
           "appliesTo": "Any user-facing copy when domain=supplier, regardless of target user (including internal users).",
           "action": "Flag Vendor or Seller as a terminology issue and suggest Supplier. Never mark copy Keep/Sudah sesuai guideline when this issue remains. Retain original Current Copy until the user explicitly applies a suggestion.",
           "scopeNote": "Do not rename code identifiers, backend schema fields, proper external names, or underlying Figma layers; this rule is for reviewed/generated user-visible copy."
-        }
+        },
+        "pilotApproval": "User approved enabling all nine Supplier guidelines for internal pilot on 29 Nov 2026 after BPI discussion. This overrides historical pending/hold flags for pilot use only; final BPI policy sign-off is not asserted."
       },
       "guidelines": [
         {
@@ -137,8 +138,8 @@
           "name": "Say what needs to be fixed.",
           "rule": "For revision, rejection, or errors, identify the actual problem and required recovery action when the information is available.",
           "applicabilityAndExceptions": "If the error reason is not known, don't invent one; signal missing context. Keep the affected document/field precise.",
-          "reviewStatus": "pending_confirmation",
-          "enabledForPilot": false,
+          "reviewStatus": "approved",
+          "enabledForPilot": true,
           "evidenceNote": "Invoice sample 'Upload ulang invoice.' lacked a visible revision reason; final approval not verified."
         },
         {
@@ -146,8 +147,8 @@
           "name": "Use language Suppliers understand.",
           "rule": "Write external Supplier-facing messages using language and the actual document names Suppliers can recognize. Translate internal BPI, Commercial, Finance, or system notes into an understandable user message.",
           "applicabilityAndExceptions": "Keep official or familiar industry terms when appropriate. Spell out ambiguous abbreviations when needed, not automatically. Follow the actual attached document's confirmed name.",
-          "reviewStatus": "pending_confirmation",
-          "enabledForPilot": false,
+          "reviewStatus": "approved",
+          "enabledForPilot": true,
           "evidenceNote": "Review requested using attached document names, and avoiding unexplained internal terms/short forms."
         },
         {
@@ -173,17 +174,17 @@
           "name": "Explain what will happen before an important action.",
           "rule": "Before destructive, replacing, repeating or hard-to-undo actions, communicate meaningful consequences supported by the actual system behavior.",
           "applicabilityAndExceptions": "Don't claim that OCR data will be deleted, documents replaced, or anything preserved unless that matches the current product behavior.",
-          "reviewStatus": "pending_confirmation",
-          "enabledForPilot": false,
+          "reviewStatus": "approved",
+          "enabledForPilot": true,
           "evidenceNote": "Sample replacement wording removed the existing OCR deletion warning; final review status not available."
         },
         {
           "id": "supplier-guideline-06",
           "name": "Be clear about what is being compared.",
           "rule": "When a mismatch must be explained, accurately identify both known reference objects and what differs.",
-          "applicabilityAndExceptions": "HOLD: A PO mismatch could involve a wrongly selected PO or a mismatched uploaded file. Only use once the specific comparison scenario is verified; otherwise ask for context.",
-          "reviewStatus": "hold",
-          "enabledForPilot": false,
+          "applicabilityAndExceptions": "A PO mismatch could involve a wrongly selected PO or a mismatched uploaded file. Apply this rule only after verifying the specific comparison scenario; otherwise ask for context. Do not invent either comparison object.",
+          "reviewStatus": "approved",
+          "enabledForPilot": true,
           "evidenceNote": "BPI noted multiple valid PO mismatch scenarios; status Hold in screenshot."
         },
         {
@@ -208,9 +209,9 @@
           "id": "supplier-guideline-09",
           "name": "Keep related message and action together.",
           "rule": "When an instruction and its related action are separated, surface the placement problem and propose UX treatment instead of only rewriting words.",
-          "applicabilityAndExceptions": "This may belong to UX/content placement rather than a copy rule. Its final decision (including which single guideline was rejected) must be verified before enabling.",
-          "reviewStatus": "pending_confirmation",
-          "enabledForPilot": false,
+          "applicabilityAndExceptions": "This may be a UX/content placement issue rather than a wording issue. Flag it as UX Change when appropriate and do not invent layout or workflow details. Historical BPI rejection mapping remains unverified in the available record.",
+          "reviewStatus": "approved",
+          "enabledForPilot": true,
           "evidenceNote": "One guideline was rejected as irrelevant, but the rejected row is not identified in the available record. Do not assume this was it."
         }
       ],
