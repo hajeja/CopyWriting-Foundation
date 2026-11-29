@@ -5,10 +5,10 @@ This folder contains the Supplier-domain configuration for Astro Product Copy Fo
 ## Current configuration
 
 - **File:** [astro-copy-config-v0.3.1-supplier-terminology.json](./astro-copy-config-v0.3.1-supplier-terminology.json)
-- **Version:** `0.3.1-pilot-draft`
-- **Status:** Working pilot baseline; **not final BPI policy**
+- **Version:** `0.3.1-pilot-approved`
+- **Status:** All nine Supplier guidelines enabled for internal pilot by user decision (29 Nov 2026); **not formal BPI policy**
 - **Canonical domain:** `supplier` (normalize legacy `vendor` domain selection to `supplier`)
-- **Enabled Supplier guidelines:** 4 approved items, selected by `reviewStatus === "approved" && enabledForPilot === true`
+- **Enabled Supplier guidelines:** 9 approved items, selected by `reviewStatus === "approved" && enabledForPilot === true`
 
 This is **one complete Foundation JSON**, containing:
 - Global copy principles and formatting rules
@@ -20,7 +20,7 @@ This is **one complete Foundation JSON**, containing:
 
 - In user-visible Supplier-domain copy, prefer **Supplier** over **Vendor** and **Seller** regardless of target user (including internal users). Flag terminology violations without automatically changing original source text.
 - Never invent business rules, document requirements, consequences, or system behavior. Request missing material context.
-- Do not treat guidelines on hold, rejected, or pending confirmation as approved requirements.
+- All nine current Supplier guidelines are enabled for this internal pilot. Keep each rule's applicability and business-context exceptions; no business facts are automatically approved.
 - Review copy for clarity, accuracy, conciseness, and user action. A wording rewrite is not always necessary.
 - Do not modify Figma layer names, code identifiers, or backend schema to enforce user-facing copy terminology.
 
@@ -36,8 +36,9 @@ This is **one complete Foundation JSON**, containing:
 
 ## Remaining review items
 
-- Confirm the exact rejected BPI guideline from the full final review record.
-- Some Supplier rules and glossary entries remain draft, hold, or pending confirmation.
+- All nine current Supplier guidelines are active for **internal pilot only**, by user decision after BPI discussion. This does not claim formal BPI sign-off.
+- Historical BPI notes mention one rejected guideline but do not identify the row. Confirm the annotated review record before formal policy release.
+- Some glossary entries still need business/domain-owner validation; enabling guidelines does not validate undocumented business rules.
 - Validate plugin/extension behavior, security, publishing, and API-key handling independently.
 
 Keep this repo **private**; do not commit API keys, actual Supplier data, or other secrets.
