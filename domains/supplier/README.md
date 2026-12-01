@@ -14,7 +14,7 @@ This is **one complete Foundation JSON**, containing:
 - Global copy principles and formatting rules
 - Component patterns and decision guardrails
 - Supplier guidelines, applicability, approval states, and exceptions
-- Supplier glossary and terminology guidance
+- Supplier glossary and terminology guidance (11 of 12 terms approved for internal pilot; e-Meterai remains pending)
 
 ## Important behavior
 
@@ -38,7 +38,7 @@ This is **one complete Foundation JSON**, containing:
 
 - All nine current Supplier guidelines are active for **internal pilot only**, by user decision after BPI discussion. This does not claim formal BPI sign-off.
 - Historical BPI notes mention one rejected guideline but do not identify the row. Confirm the annotated review record before formal policy release.
-- Some glossary entries still need business/domain-owner validation; enabling guidelines does not validate undocumented business rules.
+- Glossary review: 11 of 12 terms approved for internal pilot by user decision on 1 Dec 2026; **e-Meterai remains pending**. Term approval does not validate undocumented business rules, document equivalence, or unconfirmed requirements.
 - Validate plugin/extension behavior, security, publishing, and API-key handling independently.
 
 Keep this repo **private**; do not commit API keys, actual Supplier data, or other secrets.
