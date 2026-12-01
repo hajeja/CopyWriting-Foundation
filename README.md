@@ -16,7 +16,8 @@ Historical v0.1.0 Buyer/Mitra draft JSONs are preserved for comparison, **not** 
 
 ## Shared versus domain rules
 
-- **Global Foundation:** writing principles, formatting, component patterns and decision guardrails. The current shared global baseline is under `global` in Supplier v0.3.1 JSON. Other domains reference that section as a transitional arrangement; the runtime must explicitly load the shared `global` and must not inherit `domains.supplier`.
+- **Global Foundation:** writing principles, formatting, component patterns, decision guardrails and review instructions. The current shared global baseline is under `global` in Supplier v0.3.1 JSON. Other domains reference that section as a transitional arrangement; the runtime must explicitly load the shared `global` and must not inherit `domains.supplier`.
+- **Goal-aware review (Global):** `global.reviewInstructions` defines how an optional Copy Goal affects evaluation and rewriting. When a meaningful gap exists, describe it in existing Findings; allow purposeful rewrites but never invent behavior, destinations, promises, or business facts. Keep existing output format and do not force rewrites. The runtime must load this section explicitly; a GitHub-only change does not update deployed tools.
 - **Domain-specific Foundation:** exactly one selected domain at audit time. Do not combine Supplier, Buyer and Mitra rules or glossaries.
 - **Project Memory:** business/project/feature context is separate from guidelines. It must not silently change Foundation or be assumed as formally confirmed knowledge.
 - **Pilot approval:** Supplier, Buyer and Mitra rules are enabled for trials. This does not prove any business claim or current design-system convention. Re-validate specific rules with domain owners before production use.
