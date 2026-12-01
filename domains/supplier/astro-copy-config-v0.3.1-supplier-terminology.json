@@ -130,7 +130,8 @@
           "action": "Flag Vendor or Seller as a terminology issue and suggest Supplier. Never mark copy Keep/Sudah sesuai guideline when this issue remains. Retain original Current Copy until the user explicitly applies a suggestion.",
           "scopeNote": "Do not rename code identifiers, backend schema fields, proper external names, or underlying Figma layers; this rule is for reviewed/generated user-visible copy."
         },
-        "pilotApproval": "User approved enabling all nine Supplier guidelines for internal pilot on 29 Nov 2026 after BPI discussion. This overrides historical pending/hold flags for pilot use only; final BPI policy sign-off is not asserted."
+        "pilotApproval": "User approved enabling all nine Supplier guidelines for internal pilot on 29 Nov 2026 after BPI discussion. This overrides historical pending/hold flags for pilot use only; final BPI policy sign-off is not asserted.",
+        "glossaryApproval": "As of 1 Dec 2026, 11 of 12 glossary entries are approved for internal pilot by the user. e-Meterai stays needs_decision. Term approval does not validate unconfirmed business rules, document equivalence, abbreviation familiarity, thresholds, or workflow behavior; retain all applicability exceptions."
       },
       "guidelines": [
         {
@@ -237,7 +238,7 @@
           "preferredUsage": "Use PO when familiar in this workflow; explain the full form when needed.",
           "avoid": "Replacing every PO with a longer term by default.",
           "status": "validated",
-          "reviewStatus": "baseline_not_confirmed"
+          "reviewStatus": "approved"
         },
         {
           "term": "Invoice",
@@ -249,7 +250,7 @@
           "preferredUsage": "Use Invoice consistently for this business object when it matches the flow.",
           "avoid": "Treating Invoice, Faktur Pajak, and other documents as interchangeable.",
           "status": "validated",
-          "reviewStatus": "baseline_not_confirmed"
+          "reviewStatus": "approved"
         },
         {
           "term": "Faktur Pajak",
@@ -260,7 +261,7 @@
           "preferredUsage": "Keep Faktur Pajak where this official term is used.",
           "avoid": "Changing document issues (incomplete versus unreadable).",
           "status": "validated",
-          "reviewStatus": "baseline_not_confirmed"
+          "reviewStatus": "approved"
         },
         {
           "term": "Surat Jalan",
@@ -272,7 +273,7 @@
           "preferredUsage": "Use Surat Jalan for the corresponding document.",
           "avoid": "Unnecessary translations of established documents.",
           "status": "validated",
-          "reviewStatus": "baseline_not_confirmed"
+          "reviewStatus": "approved"
         },
         {
           "term": "GRN",
@@ -282,8 +283,8 @@
           "meaning": "Goods receipt confirmation.",
           "preferredUsage": "Validate whether this audience understands GRN; expand when useful.",
           "avoid": "Assuming all Supplier users know it.",
-          "status": "draft",
-          "reviewStatus": "needs_decision"
+          "status": "approved_for_internal_pilot",
+          "reviewStatus": "approved"
         },
         {
           "term": "Surat Pernyataan",
@@ -293,8 +294,8 @@
           "meaning": "May refer to a supporting statement related to PO/Invoice differences; confirm exact document identity.",
           "preferredUsage": "Use only for the document that is actually required; verify with BPI and document owners.",
           "avoid": "Automatically replacing Surat Konfirmasi Harga with Surat Pernyataan.",
-          "status": "draft",
-          "reviewStatus": "needs_decision"
+          "status": "approved_for_internal_pilot",
+          "reviewStatus": "approved"
         },
         {
           "term": "Surat Konfirmasi",
@@ -305,8 +306,8 @@
           "meaning": "A confirmation document; exact purpose and relationship to Surat Pernyataan must be validated.",
           "preferredUsage": "Use the actual attached/required document name after confirming identity.",
           "avoid": "Assuming different document names refer to the same file.",
-          "status": "needs decision",
-          "reviewStatus": "needs_decision"
+          "status": "approved_for_internal_pilot",
+          "reviewStatus": "approved"
         },
         {
           "term": "Meterai",
@@ -316,8 +317,8 @@
           "meaning": "Stamp duty requirement; permitted form and eligibility need Finance/business verification.",
           "preferredUsage": "Use neutral 'bermaterai' where a valid requirement exists; don't assume paper versus electronic form.",
           "avoid": "Hardcoding an unverified threshold or meterai type.",
-          "status": "draft",
-          "reviewStatus": "needs_decision"
+          "status": "approved_for_internal_pilot",
+          "reviewStatus": "approved"
         },
         {
           "term": "e-Meterai",
@@ -339,8 +340,8 @@
           "meaning": "Possible order quantity multiple/step; exact business terminology depends on workflow.",
           "preferredUsage": "Can remain when it is an accepted industry term for the relevant Supplier audience.",
           "avoid": "Unverified automatic translation or needlessly repetitive phrasing.",
-          "status": "draft",
-          "reviewStatus": "needs_decision"
+          "status": "approved_for_internal_pilot",
+          "reviewStatus": "approved"
         },
         {
           "term": "Kelipatan",
@@ -350,8 +351,8 @@
           "meaning": "Indonesian expression for quantity in multiples of a defined unit.",
           "preferredUsage": "Use only when it accurately reflects the concept and user familiarity.",
           "avoid": "Assuming Kelipatan is always better than an existing industry term.",
-          "status": "draft",
-          "reviewStatus": "needs_decision"
+          "status": "approved_for_internal_pilot",
+          "reviewStatus": "approved"
         }
       ]
     }
