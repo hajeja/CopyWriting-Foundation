@@ -108,6 +108,17 @@
       "Do not display raw markup tags (e.g. <strong>) as copy. Markup sanitization belongs in plugin code.",
       "Evaluate sentence-level clarity and coherence even when grammar is correct: check whether references are clear and the logical link from purpose or condition to user action is understandable. Suggest a rewrite only when it meaningfully improves comprehension or actionability; do not insert connectors mechanically.",
       "Evaluate conciseness and directness: remove unnecessary politeness, filler, repetition, and verbose phrasing, but preserve essential business meaning and context. Keep short UI copy short; allow longer copy when the task, risks, or consequences need explanation. Do not manufacture findings for acceptable copy."
+    ],
+    "reviewInstructions": [
+      {
+        "id": "global-review-goal-aware-01",
+        "name": "Goal-aware copy review and purposeful rewrite",
+        "appliesWhen": "An explicit Copy Goal is provided for the selected copy; otherwise keep the existing Foundation-based review behavior.",
+        "instruction": "Treat an explicitly supplied Copy Goal as the intended communication or user-action outcome. Check whether the original copy supports that goal, alongside applicable Global and domain guidelines, product context, and actual UI behavior. If a meaningful gap exists, describe it concisely within the existing Findings and use it to guide the suggested copy.",
+        "rewriteGuidance": "When a rewrite is warranted, allow purposeful changes to structure, emphasis, wording, and action-oriented language so the suggested copy better supports the stated goal. Do not restrict improvements to grammar or near-verbatim substitutions. Prefer one natural, clear, concise suggestion that fits the component and audience; do not force a persuasive tone or multiple alternatives.",
+        "safetyAndAccuracy": "Copy Goal never overrides Foundation, confirmed business meaning, or product behavior. Do not invent navigation destinations, clickable interactions, feature capabilities, guarantees, or marketing claims. If a goal cannot be fulfilled confidently without missing UI context, flag the uncertainty in existing Findings instead of fabricating a solution.",
+        "outputBehavior": "Use the current review decision and result format (Keep, Rewrite, or UX Change, existing Findings, and a single Suggested Copy when appropriate). Do not add goal-specific cards, scores, statuses, or forced rewrites. If the current copy already satisfies the goal and guidelines, Keep it."
+      }
     ]
   },
   "domains": {
