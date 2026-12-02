@@ -10,9 +10,7 @@ This folder contains the Supplier-domain configuration for Astro Product Copy Fo
 - **Canonical domain:** `supplier` (normalize legacy `vendor` domain selection to `supplier`)
 - **Enabled Supplier guidelines:** 9 approved items, selected by `reviewStatus === "approved" && enabledForPilot === true`
 
-This is **one complete Foundation JSON**, containing:
-- Global copy principles and formatting rules
-- Component patterns and decision guardrails
+The **canonical Global Foundation** (principles, formatting rules, component patterns, guardrails and review instructions) is now [shared across all tribes](../../global/astro-copy-global-foundation-v1.json). This Supplier JSON retains an identical legacy global mirror temporarily for plugin/extension compatibility. Supplier-specific guidance includes:
 - Supplier guidelines, applicability, approval states, and exceptions
 - Supplier glossary and terminology guidance (11 of 12 terms approved for internal pilot; e-Meterai remains pending)
 
@@ -26,7 +24,7 @@ This is **one complete Foundation JSON**, containing:
 
 ## Integration with Figma Plugin and Chrome Extension
 
-1. Load the same canonical config into each tool's runtime (GitHub storage alone does not update a deployed plugin/extension).
+1. Load the shared `global/astro-copy-global-foundation-v1.json#global` plus the relevant Supplier domain config into each tool's runtime (GitHub storage alone does not update a deployed plugin/extension).
 2. Confirm the applicable `global` and `domains.supplier` objects actually reach the AI audit request.
 3. Filter Supplier guidelines by approval and enabled status.
 4. Keep the review instruction, context handling, and response schema consistent across tools.
