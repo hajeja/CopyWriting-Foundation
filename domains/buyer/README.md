@@ -10,3 +10,7 @@ From `Emoji.pdf`: place emoji at the **end of title/body copy**, usually **one e
 
 ## Guardrails
 Use the shared Global Copy Foundation, but do not apply Supplier/Mitra-specific guidance to Buyer. Historical identity, goals, audience, delivery/pricing claims and behavioral techniques are reference only; verify live product facts. The old playbook's Title Case buttons and character limits also need verification against current interfaces/platforms. Each JSON rule cites its source PDF filename; the ZIP itself is not committed here.
+
+## Global Foundation
+
+Buyer, Mitra and Supplier use the same [Global Foundation](../../global/astro-copy-global-foundation-v1.json), including Goal-Aware and Style-Aware review instructions. Only the selected tribe's domain guidelines, terminology and audience context should be added; the runtime must resolve the shared file explicitly.
