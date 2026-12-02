@@ -10,8 +10,8 @@
     "approvalScope": "Internal trial only; user-authorized 2026-11-26. Does not constitute BPI, Brand, Ops, Legal, or organizational policy signoff."
   },
   "sharedGlobalFoundation": {
-    "reference": "../supplier/astro-copy-config-v0.3.1-supplier-terminology.json#global",
-    "note": "Use existing global copy principles as reference; do not carry over the Supplier-specific glossary, Supplier/Vendor naming mandate, or rules to Mitra."
+    "reference": "../../global/astro-copy-global-foundation-v1.json#global",
+    "note": "Load the shared global baseline (principles, formatting, component patterns, decision guardrails, Goal-Aware and Style-Aware reviewInstructions). Do not inherit another domain's guidelines, glossary, or audience assumptions. Runtime must explicitly resolve this path."
   },
   "domains": {
     "mitra": {
