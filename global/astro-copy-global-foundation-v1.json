@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "1.0",
+  "config": {
+    "name": "Astro Global Copywriting Foundation",
+    "version": "1.0.0-shared-pilot",
+    "status": "shared_internal_pilot_reference_not_formal_policy",
+    "scope": "Shared across Supplier, Buyer and Mitra; no domain-specific guidelines or terminology",
+    "source": "Moved unchanged from domains/supplier/astro-copy-config-v0.3.1-supplier-terminology.json#global on 2 Dec 2026"
+  },
+  "global": {
+    "principles": [
+      {
+        "id": "global-principle-01",
+        "rule": "Write clear, naturally connected sentences. Make references and the relationship between information, conditions, purposes, and actions easy to follow. Use connectors such as 'untuk', 'jika', or 'agar' only when they clarify meaning; avoid fragmented, ambiguous, or unnecessarily passive wording."
+      },
+      {
+        "id": "global-principle-02",
+        "rule": "Make the next step clear."
+      },
+      {
+        "id": "global-principle-03",
+        "rule": "Keep the business meaning intact."
+      },
+      {
+        "id": "global-principle-04",
+        "rule": "Don't add unsupported information."
+      },
+      {
+        "id": "global-principle-05",
+        "rule": "Use the same term for the same thing."
+      },
+      {
+        "id": "global-principle-06",
+        "rule": "Write for the audience and situation."
+      },
+      {
+        "id": "global-principle-07",
+        "rule": "Be concise and direct without losing necessary meaning. Remove filler, redundant politeness, repetition, and wordy constructions (for example unnecessary 'mohon', 'harap', or 'perlu diketahui bahwa'). Prefer straightforward actions and natural wording. Keep extra detail when needed for risks, conditions, consequences, or complex decisions; do not shorten at the cost of clarity or respect."
+      },
+      {
+        "id": "global-principle-08",
+        "rule": "Not every problem needs a copy fix."
+      }
+    ],
+    "formattingRules": [
+      {
+        "id": "global-format-date-time",
+        "name": "Date & Time",
+        "rule": "Astro uses WIB as the default timezone for user-facing timestamps. When showing a specific time, include \"WIB\" when timezone context is relevant. Do not infer or use another timezone unless project context explicitly says otherwise. Use the product's established Indonesian date/time format consistently."
+      }
+    ],
+    "componentPatterns": [
+      {
+        "id": "error",
+        "pattern": "Problem + Reason (if known) + Recovery",
+        "note": "Do not invent a reason. Recovery only when action is possible."
+      },
+      {
+        "id": "revision-rejection",
+        "pattern": "Affected object + Issue + Required action",
+        "note": "Use the actual object and validated issue; not generic 'upload again' if the reason is known."
+      },
+      {
+        "id": "requirement",
+        "pattern": "Condition (when relevant) + Requirement",
+        "note": "Condition must be true, and should not be repeated if already clear in UI/context. Never hardcode an unvalidated threshold."
+      },
+      {
+        "id": "request-reminder",
+        "pattern": "Reason or impact (if useful) + Action + Deadline/condition (if relevant)",
+        "note": "Mention impact when it helps explain importance or urgency, not every time. Do not invent impact."
+      },
+      {
+        "id": "warning-banner",
+        "pattern": "Situation + Impact + Action",
+        "note": "Include only details supported by project context."
+      },
+      {
+        "id": "confirmation",
+        "pattern": "Action + Consequence + Confirmation",
+        "note": "Do not remove important consequences to shorten the copy."
+      },
+      {
+        "id": "status",
+        "pattern": "Current state + Meaning / Next step (if needed)",
+        "note": "Do not imply action is required when not needed."
+      },
+      {
+        "id": "tooltip",
+        "pattern": "Meaning + Relevance (if needed)",
+        "note": "Keep concise; don't force a tooltip for familiar terms."
+      },
+      {
+        "id": "cta",
+        "pattern": "Verb + Object (when needed)",
+        "note": "Don't add an object when the surrounding UI already makes it clear."
+      }
+    ],
+    "decisionGuardrails": [
+      "Check who the user is, the component, the user goal, the actual business condition, and what is known versus missing.",
+      "Preserve the exact issue, document identity, comparison objects, consequences, and business rule; never substitute a plausible but unsupported interpretation.",
+      "When context is insufficient to confidently rewrite business-sensitive copy, Keep if acceptable or request clarification; do not fabricate specifics.",
+      "Do not automatically rewrite: first decide Keep, Rewrite, or UX Change based on the issue.",
+      "A pattern is a guide, not mandatory sentence structure.",
+      "Keep meaningful, familiar industry terms; do not blindly translate or expand acronyms.",
+      "Don't automatically turn paragraphs into checklists when current content is already easy to scan.",
+      "Do not display raw markup tags (e.g. <strong>) as copy. Markup sanitization belongs in plugin code.",
+      "Evaluate sentence-level clarity and coherence even when grammar is correct: check whether references are clear and the logical link from purpose or condition to user action is understandable. Suggest a rewrite only when it meaningfully improves comprehension or actionability; do not insert connectors mechanically.",
+      "Evaluate conciseness and directness: remove unnecessary politeness, filler, repetition, and verbose phrasing, but preserve essential business meaning and context. Keep short UI copy short; allow longer copy when the task, risks, or consequences need explanation. Do not manufacture findings for acceptable copy."
+    ],
+    "reviewInstructions": [
+      {
+        "id": "global-review-goal-aware-01",
+        "name": "Goal-aware copy review and purposeful rewrite",
+        "appliesWhen": "An explicit communication or user-action Copy Goal is provided for the selected copy. If the same field contains a tone or style direction, also apply the applicable style instruction. Otherwise keep the existing Foundation-based review behavior.",
+        "instruction": "Treat an explicitly supplied Copy Goal as the intended communication or user-action outcome. Check whether the original copy supports that goal, alongside applicable Global and domain guidelines, product context, and actual UI behavior. If a meaningful gap exists, describe it concisely within the existing Findings and use it to guide the suggested copy.",
+        "rewriteGuidance": "When a rewrite is warranted, allow purposeful changes to structure, emphasis, wording, and action-oriented language so the suggested copy better supports the stated goal. Do not restrict improvements to grammar or near-verbatim substitutions. Prefer one natural, clear, concise suggestion that fits the component and audience; do not force a persuasive tone or multiple alternatives.",
+        "safetyAndAccuracy": "Copy Goal never overrides Foundation, confirmed business meaning, or product behavior. Do not invent navigation destinations, clickable interactions, feature capabilities, guarantees, or marketing claims. If a goal cannot be fulfilled confidently without missing UI context, flag the uncertainty in existing Findings instead of fabricating a solution.",
+        "outputBehavior": "Use the current review decision and result format (Keep, Rewrite, or UX Change, existing Findings, and a single Suggested Copy when appropriate). Do not add goal-specific cards, scores, statuses, or forced rewrites. If the current copy already satisfies the goal and guidelines, Keep it."
+      },
+      {
+        "id": "global-review-style-direction-01",
+        "name": "Style-aware review and meaningful tone transformation",
+        "appliesWhen": "The user explicitly requests a tone or style change (e.g., 'buat lebih casual', 'make it friendlier', 'more concise', 'more formal') in the optional Copy Goal field or other explicit instruction. Do not impose a tone change when none was requested.",
+        "instruction": "Treat an explicit tone/style request as a rewrite direction, not only as background or a communication goal. Evaluate whether the original copy matches the requested style, and if not, briefly identify the mismatch in the existing Findings. Then make an actual tone transformation appropriate to the component and audience; do not stop at grammar repairs or replacing one formal word with a casual synonym.",
+        "rewriteGuidance": "When appropriate, vary sentence structure, cadence, voice, word choice and information order to make the difference perceptible. For 'more casual', use natural, approachable, direct Indonesian appropriate to the target user; a light conversational opening or question is allowed only if it fits the component and keeps essential information. For 'shorter', remove unnecessary phrasing without losing required details. Avoid near-verbatim results when meaningful style change is requested, but never force slang, exclamation marks, promotional tone, or unnecessary rewrites.",
+        "safetyAndAccuracy": "The requested style cannot override Global/domain guidelines, confirmed business meaning, accessibility, required terminology, component constraints or actual UI behavior. Preserve important facts such as effective dates, user actions, supported destinations and conditions. Do not invent new benefits, guarantees, destinations or interactions. If requested style conflicts with established product tone or necessary clarity, choose the closest suitable version and briefly explain the constraint in existing Findings.",
+        "outputBehavior": "Retain the existing Keep/Rewrite/UX Change decision, Findings, Original Copy, and single Suggested Copy; do not add special style sections, toggles, fields, options, or scores. When a style-only request is provided, a meaningful style mismatch may itself warrant Rewrite even if grammar is correct. With no style request, use existing standard audit behavior."
+      }
+    ]
+  }
+}
