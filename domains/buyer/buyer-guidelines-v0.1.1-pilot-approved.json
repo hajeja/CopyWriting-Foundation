@@ -8,8 +8,8 @@
     "note": "Replaces all earlier Buyer rules. Source content is historical, not formal current product/brand signoff."
   },
   "sharedGlobalFoundation": {
-    "reference": "../supplier/astro-copy-config-v0.3.1-supplier-terminology.json#global",
-    "note": "Reference the existing global baseline; buyer-only guidelines are below. Do not copy or enforce Supplier-specific guidelines or glossary."
+    "reference": "../../global/astro-copy-global-foundation-v1.json#global",
+    "note": "Load the shared global baseline (principles, formatting, component patterns, decision guardrails, Goal-Aware and Style-Aware reviewInstructions). Do not inherit another domain's guidelines, glossary, or audience assumptions. Runtime must explicitly resolve this path."
   },
   "domains": {
     "buyer": {
