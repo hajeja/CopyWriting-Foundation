@@ -34,3 +34,7 @@ Nine candidate rules now enabled for pilot testing. `glossaryCandidates` remain 
 The `v0.1.1` file has `reviewStatus: approved`, `enabledForPilot: true`, `approvalScope: pilot_only`. Plugin/extension runtimes must explicitly load it; GitHub files do not sync themselves.
 
 Future work: Validate actual UI/SOP/OJT samples with Operations, Design and researchers; establish a proper Mitra glossary and approval owner.
+
+## Global Foundation
+
+Buyer, Mitra and Supplier use the same [Global Foundation](../../global/astro-copy-global-foundation-v1.json), including Goal-Aware and Style-Aware review instructions. Only the selected tribe's domain guidelines, terminology and audience context should be added; the runtime must resolve the shared file explicitly.
