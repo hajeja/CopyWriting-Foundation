@@ -6,7 +6,7 @@
     "sourceVersion": "0.3.0-pilot-draft",
     "baseline": "BPI Supplier guideline review, 23 Oct 2026; all nine Supplier guidelines enabled for internal pilot by user decision on 29 Nov 2026 after BPI discussion.",
     "status": "approved for internal pilot by user; not formal BPI policy",
-    "migrationNotes": "Canonical domain is supplier; code should normalize legacy vendor selection to supplier. Do not duplicate domain knowledge. Historical BPI notes mention one rejected guideline without identifying the row; all nine current guidelines are enabled by user decision for internal pilot. Verify the historical rejection mapping and any disputed rule before formal BPI sign-off or broader release. Supplier domain terminology is now fixed by user decision: Supplier is mandatory for user-facing copy regardless of target audience; Vendor/Seller are detected as terminology issues."
+    "migrationNotes": "Canonical domain is supplier; code should normalize legacy vendor selection to supplier. Do not duplicate domain knowledge. Historical BPI notes mention one rejected guideline without identifying the row; all nine current guidelines are enabled by user decision for internal pilot. Verify the historical rejection mapping and any disputed rule before formal BPI sign-off or broader release. Supplier domain terminology is now fixed by user decision: Supplier is mandatory for user-facing copy regardless of target audience; Vendor/Seller are detected as terminology issues. Canonical Global Foundation now lives in global/astro-copy-global-foundation-v1.json; this file retains a temporary legacy global snapshot to avoid breaking existing plugin/extension consumers."
   },
   "global": {
     "principles": [
@@ -376,5 +376,9 @@
         }
       ]
     }
+  },
+  "sharedGlobalFoundation": {
+    "reference": "../../global/astro-copy-global-foundation-v1.json#global",
+    "note": "Canonical Global Foundation for Supplier, Buyer and Mitra. This file's global object is a temporary legacy compatibility mirror for existing clients only; do not edit it independently. Migrate clients to the shared global file before removing the mirror."
   }
 }
