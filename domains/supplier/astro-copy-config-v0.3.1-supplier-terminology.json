@@ -162,7 +162,15 @@
           "rule": "When Supplier-domain user-facing requirement copy states e-Meterai is mandatory, do not treat it as approved or pass the copy without an issue: flag the unsupported digital-only restriction and request confirmation of the business requirement. Suggest neutral 'meterai'/'bermaterai' where stamp duty itself is confirmed. Preserve original copy until the user applies a suggestion; do not invent a threshold or nominal amount. An explicit verified electronic-only requirement may override the default for that specific use case.",
           "note": "This pilot constraint is domain-specific, not a Global rule and not a legal assertion about permitted types of meterai. e-Meterai remains needs_decision in the glossary."
         },
-        "supplierCopyConventions": "For Supplier-domain UI copy, use Upload and Download (not Indonesian action equivalents) and do not embed decorative emoji in user-facing text. Standalone visual icons are permitted. These conventions are enforced by active Supplier guidelines 10–12 and must not be applied to Buyer or Mitra."
+        "supplierCopyConventions": "For Supplier-domain UI copy, use Upload and Download (not Indonesian action equivalents) and do not embed decorative emoji in user-facing text. Standalone visual icons are permitted. These conventions are enforced by active Supplier guidelines 10–12 and must not be applied to Buyer or Mitra.",
+        "invoicePoMismatchDocument": {
+          "status": "approved_for_supplier_internal_pilot",
+          "scope": "Verified monetary amount difference between Supplier-submitted Invoice and corresponding Astro-issued PO",
+          "requiredDocument": "Surat Pernyataan",
+          "notForThisScenario": "Surat Konfirmasi",
+          "action": "Flag request for Surat Konfirmasi as a context-specific business-document error; suggest Upload Surat Pernyataan if upload is supported. Verify existence of a template before mentioning it; do not generalize to other mismatches.",
+          "source": "User clarification 6 Dec 2026; domain-specific business rule, not Global Foundation and not formal BPI policy."
+        }
       },
       "guidelines": [
         {
@@ -272,6 +280,15 @@
           "reviewStatus": "approved",
           "enabledForPilot": true,
           "evidenceNote": "User-specific Supplier copy style decision on 6 Dec 2026, approved for internal pilot; not formal BPI policy."
+        },
+        {
+          "id": "supplier-guideline-13",
+          "name": "Request the correct supporting document for PO–Invoice amount mismatch.",
+          "rule": "When the amount/value on a Supplier-submitted Invoice does not match the amount/value on the PO issued by Astro, the required supporting document for this scenario is 'Surat Pernyataan', not 'Surat Konfirmasi'. The copy should identify the two documents being compared, explain the value mismatch clearly, and instruct the Supplier to Upload the Surat Pernyataan if that action is required to continue the process. Flag a request for Surat Konfirmasi in this specific verified scenario as an incorrect document requirement; do not mark it Keep/compliant.",
+          "applicabilityAndExceptions": "This business rule applies only to a verified mismatch between the monetary value of an Invoice and its corresponding Astro-issued PO. Do not automatically replace Surat Konfirmasi or Surat Konfirmasi Harga with Surat Pernyataan in other workflows, other PO discrepancies, or when the compared objects or required document are unclear. Mention use of a supplied template only where a template exists in the actual flow. Preserve confirmed process details and request clarification if the mismatch scenario is unknown.",
+          "reviewStatus": "approved",
+          "enabledForPilot": true,
+          "evidenceNote": "User-confirmed Supplier business rule on 6 Dec 2026 after comparing original text with BPI recommendation for a PO–Invoice amount difference. Approved for internal pilot; not formal BPI policy sign-off."
         }
       ],
       "glossary": [
@@ -349,9 +366,9 @@
           "aliases": [
             "Statement Letter"
           ],
-          "meaning": "May refer to a supporting statement related to PO/Invoice differences; confirm exact document identity.",
-          "preferredUsage": "Use only for the document that is actually required; verify with BPI and document owners.",
-          "avoid": "Automatically replacing Surat Konfirmasi Harga with Surat Pernyataan.",
+          "meaning": "Supporting statement document. For a verified monetary amount mismatch between a Supplier-submitted Invoice and the corresponding Astro-issued PO, this is the required document.",
+          "preferredUsage": "Use Surat Pernyataan when copy asks Suppliers to provide a supporting document for a verified Invoice–PO value mismatch. Use 'Upload Surat Pernyataan' when Upload is the available action. Refer to a template only when it exists in the actual workflow.",
+          "avoid": "Do not generalize to all mismatch/error scenarios; do not silently substitute for a different confirmed document or assume a template is always provided.",
           "status": "approved_for_internal_pilot",
           "reviewStatus": "approved"
         },
@@ -361,9 +378,9 @@
             "Confirmation Letter",
             "Surat Konfirmasi Harga"
           ],
-          "meaning": "A confirmation document; exact purpose and relationship to Surat Pernyataan must be validated.",
-          "preferredUsage": "Use the actual attached/required document name after confirming identity.",
-          "avoid": "Assuming different document names refer to the same file.",
+          "meaning": "A confirmation document whose exact purpose must match the specific business workflow; not the supporting document required for a verified Invoice–PO amount mismatch.",
+          "preferredUsage": "Use Surat Konfirmasi only in workflows where that document is actually required. For a verified Invoice–PO amount mismatch, request Surat Pernyataan instead.",
+          "avoid": "Do not request Surat Konfirmasi for a verified Invoice–PO amount mismatch. Do not treat it as interchangeable with Surat Pernyataan across all scenarios.",
           "status": "approved_for_internal_pilot",
           "reviewStatus": "approved"
         },
