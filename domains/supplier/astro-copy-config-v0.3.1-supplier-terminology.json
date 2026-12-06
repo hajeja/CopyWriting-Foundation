@@ -151,7 +151,17 @@
           "scopeNote": "Do not rename code identifiers, backend schema fields, proper external names, or underlying Figma layers; this rule is for reviewed/generated user-visible copy."
         },
         "pilotApproval": "User approved enabling all nine Supplier guidelines for internal pilot on 29 Nov 2026 after BPI discussion. This overrides historical pending/hold flags for pilot use only; final BPI policy sign-off is not asserted.",
-        "glossaryApproval": "As of 1 Dec 2026, 11 of 12 glossary entries are approved for internal pilot by the user. e-Meterai stays needs_decision. Term approval does not validate unconfirmed business rules, document equivalence, abbreviation familiarity, thresholds, or workflow behavior; retain all applicability exceptions."
+        "glossaryApproval": "As of 1 Dec 2026, 11 of 12 glossary entries are approved for internal pilot by the user. e-Meterai stays needs_decision. Term approval does not validate unconfirmed business rules, document equivalence, abbreviation familiarity, thresholds, or workflow behavior; retain all applicability exceptions.",
+        "stampDutyTermPolicy": {
+          "status": "active_supplier_pilot",
+          "unresolvedTerm": "e-Meterai",
+          "preferredNeutralTerms": [
+            "meterai",
+            "bermaterai"
+          ],
+          "rule": "When Supplier-domain user-facing requirement copy states e-Meterai is mandatory, do not treat it as approved or pass the copy without an issue: flag the unsupported digital-only restriction and request confirmation of the business requirement. Suggest neutral 'meterai'/'bermaterai' where stamp duty itself is confirmed. Preserve original copy until the user applies a suggestion; do not invent a threshold or nominal amount. An explicit verified electronic-only requirement may override the default for that specific use case.",
+          "note": "This pilot constraint is domain-specific, not a Global rule and not a legal assertion about permitted types of meterai. e-Meterai remains needs_decision in the glossary."
+        }
       },
       "guidelines": [
         {
@@ -185,7 +195,7 @@
           "id": "supplier-guideline-04",
           "name": "Make it clear when a requirement applies.",
           "rule": "When a requirement is conditional, make its applicability clear to the relevant user.",
-          "applicabilityAndExceptions": "Do not force the condition to the beginning of the sentence or repeat a context already clear from UI. Validate threshold boundaries (> / >= / =) and avoid narrowing generic 'bermaterai' to e-Meterai without Finance confirmation.",
+          "applicabilityAndExceptions": "Do not force the condition to the beginning of the sentence or repeat a context already clear from UI. Validate threshold boundaries (> / >= / =) and the actual requirement with Finance/product owner. For the current Supplier pilot, copy that mandates e-Meterai (electronic/digital stamp) without explicit scenario-specific confirmation is a meaningful requirement issue: flag it in Findings and prefer neutral 'meterai'/'bermaterai' if a stamp duty requirement is confirmed. Do not mark it Keep/compliant. Never silently drop a valid required stamp, nominal value, signature, or company stamp.",
           "reviewStatus": "approved",
           "enabledForPilot": true,
           "evidenceNote": "Invoice threshold example already states the condition; demonstrates the importance of an accurate requirement, not a faulty sentence order."
@@ -335,8 +345,8 @@
             "bermaterai"
           ],
           "meaning": "Stamp duty requirement; permitted form and eligibility need Finance/business verification.",
-          "preferredUsage": "Use neutral 'bermaterai' where a valid requirement exists; don't assume paper versus electronic form.",
-          "avoid": "Hardcoding an unverified threshold or meterai type.",
+          "preferredUsage": "For Supplier copy, prefer neutral 'meterai' or 'bermaterai' over e-Meterai when a stamp-duty requirement is confirmed but its required medium is not. Preserve verified nominal requirements if known; do not assert an unverified amount, threshold, or medium.",
+          "avoid": "Assuming a digital-only e-Meterai requirement or inventing thresholds/amounts without Finance or product owner confirmation.",
           "status": "approved_for_internal_pilot",
           "reviewStatus": "approved"
         },
@@ -347,9 +357,9 @@
             "Electronic Stamp"
           ],
           "meaning": "Electronic form of meterai.",
-          "preferredUsage": "Use only if this exact electronic form is confirmed as required or specifically relevant.",
-          "avoid": "Treating e-Meterai as mandatory for all invoices above an assumed threshold.",
-          "status": "draft",
+          "preferredUsage": "NOT approved as a default or mandatory requirement in Supplier-domain user-facing copy for this pilot. If a copy states e-Meterai is required, flag this as an unverified specific document requirement. Prefer neutral 'meterai' / 'bermaterai' when a stamp-duty requirement is confirmed, unless Finance or the product owner explicitly confirms electronic-only e-Meterai for this exact scenario.",
+          "avoid": "Do not mark mandatory e-Meterai wording as Keep/compliant just because the glossary entry is pending. Do not infer mandatory digital meterai from a nominal stamp value, invoice threshold, or example copy. Do not silently change confirmed business rules.",
+          "status": "pending_business_confirmation",
           "reviewStatus": "needs_decision"
         },
         {
