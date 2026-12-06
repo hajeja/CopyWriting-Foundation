@@ -17,6 +17,7 @@ The **canonical Global Foundation** (principles, formatting rules, component pat
 ## Important behavior
 
 - In user-visible Supplier-domain copy, prefer **Supplier** over **Vendor** and **Seller** regardless of target user (including internal users). Flag terminology violations without automatically changing original source text.
+- For Supplier pilot, flag copy that **requires e-Meterai (digital-only)** unless the exact requirement was verified by Finance/product owner. Prefer neutral `meterai` / `bermaterai` where stamp duty itself is confirmed; do not assert a threshold or nominal amount without validation. This is a copy-review rule, not a statement that e-Meterai is legally prohibited. The `e-Meterai` glossary entry remains `needs_decision`.
 - Never invent business rules, document requirements, consequences, or system behavior. Request missing material context.
 - All nine current Supplier guidelines are enabled for this internal pilot. Keep each rule's applicability and business-context exceptions; no business facts are automatically approved.
 - Review copy for clarity, accuracy, conciseness, and user action. A wording rewrite is not always necessary.
