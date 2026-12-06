@@ -161,7 +161,8 @@
           ],
           "rule": "When Supplier-domain user-facing requirement copy states e-Meterai is mandatory, do not treat it as approved or pass the copy without an issue: flag the unsupported digital-only restriction and request confirmation of the business requirement. Suggest neutral 'meterai'/'bermaterai' where stamp duty itself is confirmed. Preserve original copy until the user applies a suggestion; do not invent a threshold or nominal amount. An explicit verified electronic-only requirement may override the default for that specific use case.",
           "note": "This pilot constraint is domain-specific, not a Global rule and not a legal assertion about permitted types of meterai. e-Meterai remains needs_decision in the glossary."
-        }
+        },
+        "supplierCopyConventions": "For Supplier-domain UI copy, use Upload and Download (not Indonesian action equivalents) and do not embed decorative emoji in user-facing text. Standalone visual icons are permitted. These conventions are enforced by active Supplier guidelines 10–12 and must not be applied to Buyer or Mitra."
       },
       "guidelines": [
         {
@@ -244,6 +245,33 @@
           "reviewStatus": "approved",
           "enabledForPilot": true,
           "evidenceNote": "One guideline was rejected as irrelevant, but the rejected row is not identified in the available record. Do not assume this was it."
+        },
+        {
+          "id": "supplier-guideline-10",
+          "name": "Use Upload for file-upload actions.",
+          "rule": "For Supplier-domain user-facing copy, consistently use 'Upload' instead of 'unggah', 'mengunggah', 'diunggah', or other Indonesian variants when describing the user action of uploading a file or document. Use natural capitalization and sentence structure for the UI context (for example, button 'Upload' or instruction 'Upload ulang dokumen').",
+          "applicabilityAndExceptions": "Applies to relevant UI copy for file/document upload actions, including buttons, instructions, errors, and helper text. Do not mechanically replace terms in code identifiers, underlying Figma layer names, proper names, logs, or quoted historical evidence. Preserve actual product behavior; do not imply upload is available when it is not.",
+          "reviewStatus": "approved",
+          "enabledForPilot": true,
+          "evidenceNote": "User-specific Supplier copy terminology decision on 6 Dec 2026, approved for internal pilot; not formal BPI policy."
+        },
+        {
+          "id": "supplier-guideline-11",
+          "name": "Use Download for file-download actions.",
+          "rule": "For Supplier-domain user-facing copy, consistently use 'Download' instead of 'unduh', 'mengunduh', 'diunduh', or other Indonesian variants when describing the user action of downloading a file or document. Use natural capitalization and sentence structure for the UI context (for example, button 'Download' or instruction 'Download template').",
+          "applicabilityAndExceptions": "Applies to user-facing file/document download actions. Do not mechanically replace technical identifiers, names of products, underlying Figma layer names, or quoted historical evidence. Do not invent downloadable files or an available download action.",
+          "reviewStatus": "approved",
+          "enabledForPilot": true,
+          "evidenceNote": "User-specific Supplier copy terminology decision on 6 Dec 2026, approved for internal pilot; not formal BPI policy."
+        },
+        {
+          "id": "supplier-guideline-12",
+          "name": "Avoid emojis embedded in UI text.",
+          "rule": "Do not include decorative emoji characters directly within Supplier-domain user-facing UI text, including banners, announcements, titles, descriptions, labels, buttons, and instructions. Flag such emoji within copy and suggest plain-language wording without the embedded emoji.",
+          "applicabilityAndExceptions": "This rule concerns emojis embedded in the text itself. Standalone UI icon components (e.g., alert/warning or information icons rendered separately) are allowed and must not be flagged as text-emoji violations. Do not alter icon assets, code identifiers, or existing Figma layer names; only review user-visible copy.",
+          "reviewStatus": "approved",
+          "enabledForPilot": true,
+          "evidenceNote": "User-specific Supplier copy style decision on 6 Dec 2026, approved for internal pilot; not formal BPI policy."
         }
       ],
       "glossary": [
@@ -381,6 +409,33 @@
           "meaning": "Indonesian expression for quantity in multiples of a defined unit.",
           "preferredUsage": "Use only when it accurately reflects the concept and user familiarity.",
           "avoid": "Assuming Kelipatan is always better than an existing industry term.",
+          "status": "approved_for_internal_pilot",
+          "reviewStatus": "approved"
+        },
+        {
+          "term": "Upload",
+          "aliases": [
+            "Unggah",
+            "Mengunggah",
+            "Diunggah",
+            "Unggah ulang"
+          ],
+          "meaning": "User action to submit/upload a file or document to the system.",
+          "preferredUsage": "Use 'Upload' for Supplier-domain user-facing file actions, with natural syntax and capitalization such as 'Upload dokumen' and 'Upload ulang dokumen'.",
+          "avoid": "Use of 'unggah' / 'mengunggah' / 'diunggah' for file upload actions in Supplier copy.",
+          "status": "approved_for_internal_pilot",
+          "reviewStatus": "approved"
+        },
+        {
+          "term": "Download",
+          "aliases": [
+            "Unduh",
+            "Mengunduh",
+            "Diunduh"
+          ],
+          "meaning": "User action to download a file or document from the system.",
+          "preferredUsage": "Use 'Download' for Supplier-domain user-facing file actions, with natural syntax and capitalization such as 'Download template'.",
+          "avoid": "Use of 'unduh' / 'mengunduh' / 'diunduh' for file download actions in Supplier copy.",
           "status": "approved_for_internal_pilot",
           "reviewStatus": "approved"
         }
