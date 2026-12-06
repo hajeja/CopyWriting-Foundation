@@ -6,7 +6,7 @@ Private workspace for Astro Product Copy Foundation, organized by **domain**. Fi
 
 | Domain | Current active reference | Status |
 | --- | --- | --- |
-| Supplier | [Supplier v0.3.1](domains/supplier/astro-copy-config-v0.3.1-supplier-terminology.json) | 9 approved + enabled Supplier guidelines for internal pilot (user decision after BPI discussion); not formal BPI policy |
+| Supplier | [Supplier v0.3.1](domains/supplier/astro-copy-config-v0.3.1-supplier-terminology.json) | 12 approved + enabled Supplier guidelines for internal pilot (user decision after BPI discussion); not formal BPI policy |
 | Buyer | [Buyer v0.1.1](domains/buyer/buyer-guidelines-v0.1.1-pilot-approved.json) | 25 enabled; **approved for internal pilot** at user request, not formal policy |
 | Mitra | [Mitra v0.1.1](domains/mitra/mitra-guidelines-v0.1.1-pilot-approved.json) | 9 enabled; **approved for internal pilot** at user request, not formal policy |
 
