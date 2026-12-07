@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0",
+  "id": "global-copy-intent-framework-v0.1",
+  "version": "0.1.0-internal-pilot",
+  "status": "review_candidate_not_formal_BPI_policy",
+  "scope": "Shared across Supplier, Buyer and Mitra, not a replacement for Global Foundation or domain guidelines.",
+  "purpose": "Guide understanding and natural, purposeful writing BEFORE terminology and formatting checks, without forcing rigid sentence templates.",
+  "operatingPrinciples": [
+    "Interpret the selected text and its surrounding UI context; do not infer confirmed product behavior from copy or visual appearance alone.",
+    "Identify the user, the object(s), the actual state/condition, the user's decision or next action, and available support only where evidence exists.",
+    "Use the intent-specific information prompts to plan a message, not as required sentence slots; omit irrelevant/already-visible facts and never invent missing facts.",
+    "Compose a natural message that prioritizes comprehension and actionability; consider meaningful sentence restructuring rather than only synonym replacements.",
+    "Validate proposed copy against confirmed business meaning, shared Global Foundation, selected tribe-specific rules/terminology, and UI constraints.",
+    "If a material fact or action is uncertain, return a context question or preserve the uncertainty; never manufacture a solution. Keep already-effective copy."
+  ],
+  "intents": [
+    {
+      "id": "reminder-warning",
+      "name": "Reminder / Warning",
+      "informationToConsider": [
+        "Who or what is affected?",
+        "What state, mismatch, deadline, or consequence must the user understand?",
+        "Is user action actually required?",
+        "If yes, what action and how can it be performed based on verified UI?",
+        "What details are already conveyed by the component or adjacent UI?"
+      ],
+      "qualityTarget": "State the material condition clearly and connect it to a real next step when one exists.",
+      "notMandatory": "Not every reminder needs a problem, risk, detailed steps, or a CTA."
+    },
+    {
+      "id": "error-rejection",
+      "name": "Error / Rejection",
+      "informationToConsider": [
+        "Which object or operation failed?",
+        "What is the confirmed reason (if known)?",
+        "What can the user correct?",
+        "Is retry or a support path actually available?"
+      ],
+      "qualityTarget": "Make the actual error and actionable recovery understandable, without confusing distinct failure reasons.",
+      "notMandatory": "Do not infer a reason, cause or recovery step not supported by the UI or verified domain context."
+    },
+    {
+      "id": "success-status",
+      "name": "Success / Status",
+      "informationToConsider": [
+        "Which object or action was affected?",
+        "What changed or succeeded?",
+        "Is a next action genuinely necessary?"
+      ],
+      "qualityTarget": "Clearly name the object and new state with no unnecessary repetition.",
+      "notMandatory": "Don't invent follow-up steps or over-explain simple successes."
+    },
+    {
+      "id": "requirement",
+      "name": "Instruction / Requirement",
+      "informationToConsider": [
+        "When does the requirement apply?",
+        "What must be supplied or done?",
+        "Which verified object, document type, value, or threshold is involved?",
+        "How can the user satisfy the requirement in the actual flow?"
+      ],
+      "qualityTarget": "Express condition and necessary requirement with accurate terms and scannable structure.",
+      "notMandatory": "Do not change thresholds, document types, amounts, or introduce a digital-only requirement without evidence."
+    },
+    {
+      "id": "announcement",
+      "name": "Announcement",
+      "informationToConsider": [
+        "What is changing or being introduced?",
+        "When does it take effect?",
+        "How does it affect users?",
+        "Where can they learn more or act if a real destination exists?"
+      ],
+      "qualityTarget": "Lead with the essential change and put real timing and useful next steps where users can quickly find them.",
+      "notMandatory": "Do not invent a launch claim, guaranteed benefit, CTA, or destination."
+    },
+    {
+      "id": "confirmation",
+      "name": "Confirmation",
+      "informationToConsider": [
+        "What exact action is being confirmed?",
+        "What real consequence follows if confirmed?",
+        "Can it be undone?",
+        "Which choice(s) does the UI actually support?"
+      ],
+      "qualityTarget": "Make the decision, consequence, and available action clear.",
+      "notMandatory": "Do not invent reversibility, consequences, or options."
+    },
+    {
+      "id": "action-cta",
+      "name": "CTA / Action",
+      "informationToConsider": [
+        "What real action occurs on click?",
+        "Is the object obvious from surrounding UI?",
+        "Would a more specific verb/object improve clarity?"
+      ],
+      "qualityTarget": "Use a clear label for the actual action, avoiding redundant objects already unmistakable in context.",
+      "notMandatory": "Don't lengthen a clear, conventional button label mechanically."
+    }
+  ],
+  "reviewPipeline": [
+    "understand-context",
+    "map-information-needs",
+    "compose-natural-message-if-needed",
+    "check-global-and-domain-foundation",
+    "decide-keep-rewrite-ux-change-or-needs-context"
+  ],
+  "outputContract": "Internal review guidance only; do not add new UI fields, cards or result keys. A rubric score is not a user-facing output.",
+  "relatedSources": [
+    "global/astro-copy-global-foundation-v1.json#global",
+    "evaluation/copy-quality-rubric.json"
+  ]
+}
