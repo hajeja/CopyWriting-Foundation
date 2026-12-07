@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0",
+  "id": "supplier-editorial-examples-v0.1",
+  "version": "0.1.0-review-candidate",
+  "status": "curated_from_historical_BPI_feedback_requires_internal_validation",
+  "scope": "Supplier domain only; do not treat historical proposed copy as an automatically approved business rule or a literal mandatory rewrite.",
+  "sources": [
+    {
+      "id": "katiea-feedback",
+      "document": "Samples Buat Kak Caithya  - Copy feedback.pdf",
+      "scope": "Katiea · Invoice"
+    },
+    {
+      "id": "guideline-board",
+      "document": "Supplier_Guideline_Review_Board.xlsx",
+      "tab": "Guideline Review",
+      "decisionStatus": "Pending as recorded in the historical sheet"
+    }
+  ],
+  "exampleUsage": {
+    "positiveReferences": "May be used as few-shot editorial reasoning examples when the task and component intent match. Learn why the communication is better; do not reproduce its wording or facts for unrelated projects.",
+    "counterexamples": "Use only for critique/safety checks and offline evaluations: never show the counterexample's proposed copy as the target answer.",
+    "selection": "Use at most a small number of relevant examples. If evidence is missing or conflicts with a later domain guideline, prioritize confirmed context and current Foundation. Do not contaminate Buyer or Mitra audit prompts."
+  },
+  "examples": [
+    {
+      "id": "supplier-editorial-01",
+      "type": "positive_reference_with_conditions",
+      "copyIntent": "reminder-warning",
+      "component": "Important reminder in Ajukan Invoice / Tagihan Invoice",
+      "originalCopy": "Terdapat 1 tagihan dengan perbedaan nilai yang signifikan dibandingkan PO yang diterbitkan ASTRO. Wajib upload surat konfirmasi.",
+      "historicalBpiProposedCopy": "Terdapat perbedaan nilai antara PO yang diterbitkan ASTRO dan invoice yang Anda ajukan. Untuk melanjutkan proses, mohon lampirkan Surat Pernyataan menggunakan template yang tersedia.",
+      "editorialLesson": "Name both compared objects (Supplier-submitted Invoice vs Astro-issued PO), identify the actual mismatch, and connect a confirmed supporting-document action to the next step. A meaningful rewrite can restructure information rather than only replace technical words.",
+      "verifiedDomainRule": "supplier-guideline-13",
+      "requiredReview": [
+        "Use 'Astro' for ordinary product brand copy only where applicable; preserve context-specific brand conventions.",
+        "Where the UI supports file uploading, prefer 'Upload' per Supplier guideline 10; historical BPI text is retained verbatim as evidence.",
+        "Use Surat Pernyataan only for the verified Invoice–PO amount mismatch, never assume document interchangeability.",
+        "Mention a template or continuation behavior only when confirmed for the tested flow; do not manufacture it.",
+        "Treat 'signifikan' as a threshold only when verified; do not infer a numeric threshold."
+      ],
+      "approval": "Historical BPI proposed wording, not formally confirmed as final copy",
+      "reference": {
+        "sourceId": "katiea-feedback",
+        "location": "page 1, Ajukan Invoice - Tagihan Invoice / Important reminder",
+        "crossCheck": "guideline-board row 2 for term difference",
+        "sourceDecision": "Historical review Pending"
+      }
+    },
+    {
+      "id": "supplier-editorial-02",
+      "type": "positive_reference",
+      "copyIntent": "success-status",
+      "component": "Notification after Invoice total confirmation",
+      "originalCopy": "Total tagihan berhasil di konfirmasi",
+      "historicalBpiProposedCopy": "Total tagihan invoice telah dikonfirmasi",
+      "editorialLesson": "Identify the object and resulting status in a short, natural notification. Improve ambiguity and language quality without inventing a follow-up action or always forcing a long formula.",
+      "requiredReview": [
+        "Use current Supplier terminology and the verified status; do not add a cause, guarantee, or new action.",
+        "Check whether 'Invoice' is already visible as immediately adjacent UI context before repeating it."
+      ],
+      "approval": "Historical BPI proposed wording, not formally confirmed as final copy",
+      "reference": {
+        "sourceId": "katiea-feedback",
+        "location": "page 2, Ajukan Invoice / Notification"
+      }
+    },
+    {
+      "id": "supplier-editorial-03",
+      "type": "counterexample",
+      "copyIntent": "confirmation",
+      "component": "Upload ulang dokumen / confirmation pop-up",
+      "originalCopy": "Upload ulang dokumen?\nAnda akan kembali ke panduan upload. Data yang diekstrak dari OCR akan dihapus jika Anda mengunggah ulang invoice.",
+      "historicalBpiProposedCopy": "Upload ulang dokumen? Dokumen yang diunggah sebelumnya akan digantikan oleh dokumen baru.",
+      "editorialLesson": "A cleaner or shorter sentence can be a bad rewrite when it drops a verified consequence (loss of OCR-extracted data) or substitutes a different system behavior. Preserve the actual consequence and confirm replacement/navigation behavior before rewriting.",
+      "counterexampleReason": "The historical proposal omits the OCR-deletion consequence and changes what the user is told will happen. It must NOT be used as a gold-standard rewrite.",
+      "requiredReview": [
+        "If the OCR deletion and return to upload guide are real, keep them explicit before confirming.",
+        "Do not conflate 'replace uploaded document' with 'delete extracted OCR data' without verified product behavior.",
+        "Use current Supplier 'Upload' wording if rephrasing, without altering factual meaning."
+      ],
+      "approval": "Negative example only; source note identifies the lost OCR detail",
+      "reference": {
+        "sourceId": "katiea-feedback",
+        "location": "page 1, Ajukan Invoice - Dokumen / Upload Ulang Dokumen",
+        "crossCheck": "guideline-board row 4",
+        "sourceDecision": "Historical review Pending"
+      }
+    }
+  ]
+}
