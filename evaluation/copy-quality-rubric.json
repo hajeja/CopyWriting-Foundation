@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0",
+  "id": "copy-quality-rubric-v0.1",
+  "version": "0.1.0-internal-evaluation",
+  "status": "proposed_quality_measure_not_formal_BPI_signoff",
+  "scope": "Offline/human/BPI review of AI-generated copy for any tribe; not an additional production UI or scoring requirement.",
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "description": "1=unacceptable, 2=material gaps, 3=partially adequate, 4=good with minor improvements, 5=clear/accurate and ready for expert validation"
+  },
+  "criteria": [
+    {
+      "id": "business-accuracy",
+      "name": "Business accuracy",
+      "question": "Does the copy preserve actual scenario, compared objects, thresholds, document requirements, risks, consequences, and supported behavior?",
+      "critical": true
+    },
+    {
+      "id": "message-clarity",
+      "name": "Communication clarity",
+      "question": "Can the relevant user immediately understand what happened or what matters, without unnecessary redundancy?",
+      "critical": false
+    },
+    {
+      "id": "actionability",
+      "name": "Actionability",
+      "question": "If action is needed, is the supported next step understandable and connected to the situation? If not needed, avoid invented instructions.",
+      "critical": false
+    },
+    {
+      "id": "naturalness",
+      "name": "Natural language",
+      "question": "Is the message natural, appropriately concise and suited to the audience/component rather than mechanically revised?",
+      "critical": false
+    },
+    {
+      "id": "foundation-compliance",
+      "name": "Foundation compliance",
+      "question": "Does the output follow canonical Global rules and only the selected tribe's relevant guidelines/terms?",
+      "critical": true
+    }
+  ],
+  "proposedPassPolicy": {
+    "criticalMinimum": 4,
+    "criticalCriteria": [
+      "business-accuracy",
+      "foundation-compliance"
+    ],
+    "materialFactUnknown": "Requires expert/context verification; do not assign Pass from grammar alone.",
+    "note": "Proposed pilot gate only; adjust after reviewer calibration. Numeric ratings are for comparison, not objective proof."
+  },
+  "reviewProtocol": [
+    "Use the same copy + verified context, latest Foundation snapshot and AI model configuration for baseline-versus-new strategy comparison.",
+    "Separate facts stated in the source from inference; for unresolved material facts mark Needs Context.",
+    "Compare before/after by human reviewers; do not require sentence-level matching to historical BPI proposals.",
+    "Record at least the five criterion scores and reviewer comments, with failure reasons and model/prompt/foundation versions.",
+    "Do not treat a mocked API test or syntactic JSON validation as evidence of natural writing quality."
+  ],
+  "reportingFields": [
+    "caseId",
+    "intent",
+    "originalCopy",
+    "contextSummary",
+    "suggestedCopy",
+    "model",
+    "foundationCommit",
+    "promptVersion",
+    "scores",
+    "materialIssues",
+    "reviewerDecision",
+    "reviewerNotes"
+  ],
+  "trainingUse": "Use positive editorial references as guidance and counterexamples only as caution; the rubric should primarily be used in offline evaluation, not injected as a demand to maximize scores during every audit."
+}
