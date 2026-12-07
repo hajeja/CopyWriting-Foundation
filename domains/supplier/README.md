@@ -25,6 +25,10 @@ The **canonical Global Foundation** (principles, formatting rules, component pat
 - Review copy for clarity, accuracy, conciseness, and user action. A wording rewrite is not always necessary.
 - Do not modify Figma layer names, code identifiers, or backend schema to enforce user-facing copy terminology.
 
+## Historical BPI editorial examples (pilot)
+
+[editorial-examples.json](./editorial-examples.json) contains three cases sourced from the original BPI feedback files. Two are positive references for clearer communication, while one is a **counterexample** showing how a shorter rewrite can drop the verified OCR deletion consequence. Historical BPI proposed copy is kept verbatim as source evidence, even where later terminology rules differ. Never treat any proposal as final approved copy, and never use a counterexample's proposed wording as the target rewrite. The [shared intent framework](../../global/copy-intent-framework.json) and [offline rubric](../../evaluation/copy-quality-rubric.json) are separate from Supplier domain guideline enforcement.
+
 ## Integration with Figma Plugin and Chrome Extension
 
 1. Load the shared `global/astro-copy-global-foundation-v1.json#global` plus the relevant Supplier domain config into each tool's runtime (GitHub storage alone does not update a deployed plugin/extension).
