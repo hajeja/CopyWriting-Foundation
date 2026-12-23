@@ -12,7 +12,7 @@ Private workspace for Astro Product Copy Foundation, organized by **domain**. Fi
 
 Read the [Supplier](domains/supplier/README.md), [Buyer](domains/buyer/README.md), and [Mitra](domains/mitra/README.md) notes for sources, scope and known caveats.
 
-Historical Buyer/Mitra draft JSONs are preserved for comparison, **not** for active use. The former Buyer v0.1.1 filename is retained only as a compatibility alias; all new integrations must use the canonical Buyer v0.2.0 path. Do not merge old and new versions into the AI prompt.
+Draft configs remain inactive: Buyer v0.2.0-playbook-draft and Mitra v0.1.0-research-draft are preserved for reference, **not** for runtime loading. Former Buyer and Mitra filenames are retained only as compatibility aliases for existing consumers; all new integrations must use the canonical versioned paths. Do not merge draft and active versions into the AI prompt.
 
 ## Shared versus domain rules
 
