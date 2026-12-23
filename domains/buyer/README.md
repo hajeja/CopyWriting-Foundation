@@ -2,7 +2,8 @@
 
 Entire Buyer domain rewritten from user-uploaded **UX Writing Playbook (1)(1).zip** (52 PDF files), 2026-11-26, replacing the previous 10-rule summary. Includes voice and tone, journey tone, writing principles, formatting (abbreviations, acronyms, capitalization, brand, currency, dates, time, phone numbers, measurements, numbers, spelling and emphasis), emojis, and notification/release-note limitations.
 
-- [Buyer pilot guidelines](./buyer-guidelines-v0.1.1-pilot-approved.json) — retains the previously authorized internal pilot status, not formal brand approval.
+- [Buyer Foundation v0.2.0](./buyer-guidelines-v0.2.0-playbook-replacement.json) — latest playbook-replacement version; enabled for internal pilot only, not formal brand approval.
+- Legacy compatibility path: `buyer-guidelines-v0.1.1-pilot-approved.json`. Keep only for existing consumers; all new integrations must use v0.2.0.
 - [Buyer draft guidelines](./buyer-guidelines-v0.1-draft.json) — same source rules, disabled pending approval.
 
 ## Emoji
