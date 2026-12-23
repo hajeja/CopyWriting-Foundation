@@ -5,7 +5,7 @@
     "version": "0.1.0-research-draft",
     "status": "draft_from_fulfillment_findings_not_approved",
     "source": "Earlier Mitra / Fulfillment field-user discussions and copywriting scope (Aug-Nov 2026), not a finalized Mitra guideline document",
-    "note": "This pack contains draft hypotheses and observations. Human review of real Mitra workflows is required before activating any rule."
+    "note": "LEGACY COMPATIBILITY ALIAS: this file's content and declared version match the canonical Mitra v0.1.0 research draft at domains/mitra/mitra-guidelines-v0.1.0-research-draft.json. Use the canonical v0.1.0 research-draft path for new references. This pack contains draft hypotheses and observations. Human review of real Mitra workflows is required before activating any rule."
   },
   "sharedGlobalFoundation": {
     "reference": "../supplier/astro-copy-config-v0.3.1-supplier-terminology.json#global",

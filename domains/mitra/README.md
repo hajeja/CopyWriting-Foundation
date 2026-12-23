@@ -2,7 +2,9 @@
 
 **Current trial config:** [v0.1.1 — Approved for Pilot](./mitra-guidelines-v0.1.1-pilot-approved.json) · **9 enabled guidelines**.
 
-**Original source snapshot:** [v0.1.0 — Research Draft](./mitra-guidelines-v0.1-draft.json) (preserved unchanged).
+**Original source snapshot:** [v0.1.0 — Research Draft](./mitra-guidelines-v0.1.0-research-draft.json) (preserved unchanged).
+
+Legacy compatibility path: `mitra-guidelines-v0.1-draft.json`. Keep only for existing consumers; all new references should use the canonical v0.1.0 research-draft path.
 
 ## Approval scope and source
 

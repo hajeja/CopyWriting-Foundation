@@ -1,18 +1,18 @@
 # CopyWriting Foundation
 
-Private workspace for Astro Product Copy Foundation, organized by **domain**. Files here supply guideline data; GitHub changes do **not** automatically update the Chrome Extension or Figma Plugin.
+Public repository for Astro Product Copy Foundation, organized by **domain**. Files here supply guideline data; GitHub changes do **not** automatically update the Chrome Extension or Figma Plugin.
 
 ## Domain configs for testing
 
 | Domain | Current active reference | Status |
 | --- | --- | --- |
 | Supplier | [Supplier v0.3.1](domains/supplier/astro-copy-config-v0.3.1-supplier-terminology.json) | 13 approved + enabled Supplier guidelines for internal pilot (user decision after BPI discussion); not formal BPI policy |
-| Buyer | [Buyer v0.1.1](domains/buyer/buyer-guidelines-v0.1.1-pilot-approved.json) | 25 enabled; **approved for internal pilot** at user request, not formal policy |
+| Buyer | [Buyer v0.2.0](domains/buyer/buyer-guidelines-v0.2.0-playbook-replacement.json) | 25 enabled; internal pilot only, not formal product/brand policy |
 | Mitra | [Mitra v0.1.1](domains/mitra/mitra-guidelines-v0.1.1-pilot-approved.json) | 9 enabled; **approved for internal pilot** at user request, not formal policy |
 
 Read the [Supplier](domains/supplier/README.md), [Buyer](domains/buyer/README.md), and [Mitra](domains/mitra/README.md) notes for sources, scope and known caveats.
 
-Historical v0.1.0 Buyer/Mitra draft JSONs are preserved for comparison, **not** for active use. Do not merge old and new versions into the AI prompt.
+Draft configs remain inactive: Buyer v0.2.0-playbook-draft and Mitra v0.1.0-research-draft are preserved for reference, **not** for runtime loading. Former Buyer and Mitra filenames are retained only as compatibility aliases for existing consumers; all new integrations must use the canonical versioned paths. Do not merge draft and active versions into the AI prompt.
 
 ## Shared versus domain rules
 
@@ -40,4 +40,4 @@ Historical v0.1.0 Buyer/Mitra draft JSONs are preserved for comparison, **not** 
 - Confirm actual runtime rules loaded, version, enabled guideline count and applicable context before auditing.
 - Preserve current Supplier working behavior; implement multi-domain loading without breaking existing audits.
 
-Never commit API keys, confidential transactional data or secrets. Keep the repository private.
+This repository is public. Never commit API keys, credentials, confidential transactional data, personal data, or other secrets. Review all new examples and source material for sensitive information before committing.
