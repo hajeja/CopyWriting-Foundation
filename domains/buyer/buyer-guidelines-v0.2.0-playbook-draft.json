@@ -21,7 +21,7 @@
         "drafts": "The earlier v0.1.0 Buyer draft is archived. This v0.2.0-playbook-draft remains disabled pending approval. The v0.2.0-playbook-replacement file is enabled for internal pilot only; neither status constitutes formal product or brand signoff.",
         "nonFabrication": "Never invent delivery speed, shipping fees, discounts, promos, stock, payment outcomes, urgency or business capabilities.",
         "scope": "Buyer product UX. Do not automatically apply Buyer capitalization, voice, or marketing tone to Supplier, Mitra, or Admin.",
-        "pilotApproval": "All domain guidelines activated for user-led internal trial on 2026-11-26. Formal policy signoff is not established.",
+        "pilotApproval": "This v0.2.0-playbook-draft is disabled pending approval. The separate v0.2.0-playbook-replacement file is enabled for user-led internal pilot only as of 2026-11-26. Formal product/brand signoff is not established.",
         "scopeNotes": "Guidelines are stylistic/research-derived pilot heuristics; do not treat them as evidence of business behavior.",
         "legacyWarning": "Source is historical playbook; validate current brand, UI, formatting and platform limits. Treat historic delivery, price and personas as background only, never active promises."
       },
