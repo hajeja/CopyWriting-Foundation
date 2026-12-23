@@ -1,6 +1,6 @@
 # CopyWriting Foundation
 
-Private workspace for Astro Product Copy Foundation, organized by **domain**. Files here supply guideline data; GitHub changes do **not** automatically update the Chrome Extension or Figma Plugin.
+Public repository for Astro Product Copy Foundation, organized by **domain**. Files here supply guideline data; GitHub changes do **not** automatically update the Chrome Extension or Figma Plugin.
 
 ## Domain configs for testing
 
@@ -40,4 +40,4 @@ Draft configs remain inactive: Buyer v0.2.0-playbook-draft and Mitra v0.1.0-rese
 - Confirm actual runtime rules loaded, version, enabled guideline count and applicable context before auditing.
 - Preserve current Supplier working behavior; implement multi-domain loading without breaking existing audits.
 
-Never commit API keys, confidential transactional data or secrets. Keep the repository private.
+This repository is public. Never commit API keys, credentials, confidential transactional data, personal data, or other secrets. Review all new examples and source material for sensitive information before committing.
