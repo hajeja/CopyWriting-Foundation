@@ -7,12 +7,12 @@ Private workspace for Astro Product Copy Foundation, organized by **domain**. Fi
 | Domain | Current active reference | Status |
 | --- | --- | --- |
 | Supplier | [Supplier v0.3.1](domains/supplier/astro-copy-config-v0.3.1-supplier-terminology.json) | 13 approved + enabled Supplier guidelines for internal pilot (user decision after BPI discussion); not formal BPI policy |
-| Buyer | [Buyer v0.1.1](domains/buyer/buyer-guidelines-v0.1.1-pilot-approved.json) | 25 enabled; **approved for internal pilot** at user request, not formal policy |
+| Buyer | [Buyer v0.2.0](domains/buyer/buyer-guidelines-v0.2.0-playbook-replacement.json) | 25 enabled; internal pilot only, not formal product/brand policy |
 | Mitra | [Mitra v0.1.1](domains/mitra/mitra-guidelines-v0.1.1-pilot-approved.json) | 9 enabled; **approved for internal pilot** at user request, not formal policy |
 
 Read the [Supplier](domains/supplier/README.md), [Buyer](domains/buyer/README.md), and [Mitra](domains/mitra/README.md) notes for sources, scope and known caveats.
 
-Historical v0.1.0 Buyer/Mitra draft JSONs are preserved for comparison, **not** for active use. Do not merge old and new versions into the AI prompt.
+Historical Buyer/Mitra draft JSONs are preserved for comparison, **not** for active use. The former Buyer v0.1.1 filename is retained only as a compatibility alias; all new integrations must use the canonical Buyer v0.2.0 path. Do not merge old and new versions into the AI prompt.
 
 ## Shared versus domain rules
 
