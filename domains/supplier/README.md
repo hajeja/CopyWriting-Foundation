@@ -46,4 +46,4 @@ The **canonical Global Foundation** (principles, formatting rules, component pat
 - Glossary review: 13 of 14 terms approved for internal pilot (original 11 approved 1 Dec, Upload/Download added 6 Dec 2026); **e-Meterai remains pending**. Term approval does not validate undocumented business rules, document equivalence, or unconfirmed requirements.
 - Validate plugin/extension behavior, security, publishing, and API-key handling independently.
 
-Keep this repo **private**; do not commit API keys, actual Supplier data, or other secrets.
+This repository is public. Do not commit API keys, credentials, confidential Supplier data, personal data, or other secrets. Review historical examples and new source material for sensitive information before committing.
