@@ -4,9 +4,9 @@
     "name": "Astro Copy System",
     "version": "0.3.1-pilot-approved",
     "sourceVersion": "0.3.0-pilot-draft",
-    "baseline": "BPI Supplier guideline review, 23 Oct 2026; all nine Supplier guidelines enabled for internal pilot by user decision on 29 Nov 2026 after BPI discussion.",
+    "baseline": "Initial BPI Supplier guideline review, 23 Oct 2026; expanded through user-approved internal-pilot updates on 29 Nov and 6 Dec 2026. Current configuration contains 13 active Supplier guidelines.",
     "status": "approved for internal pilot by user; not formal BPI policy",
-    "migrationNotes": "Canonical domain is supplier; code should normalize legacy vendor selection to supplier. Do not duplicate domain knowledge. Historical BPI notes mention one rejected guideline without identifying the row; all nine current guidelines are enabled by user decision for internal pilot. Verify the historical rejection mapping and any disputed rule before formal BPI sign-off or broader release. Supplier domain terminology is now fixed by user decision: Supplier is mandatory for user-facing copy regardless of target audience; Vendor/Seller are detected as terminology issues. Canonical Global Foundation now lives in global/astro-copy-global-foundation-v1.json; this file retains a temporary legacy global snapshot to avoid breaking existing plugin/extension consumers."
+    "migrationNotes": "Canonical domain is supplier; code should normalize legacy vendor selection to supplier. Do not duplicate domain knowledge. Historical BPI notes mention one rejected guideline without identifying the row; all 13 current guidelines are enabled by user decision for internal pilot. Verify the historical rejection mapping and any disputed rule before formal BPI sign-off or broader release. Supplier domain terminology is now fixed by user decision: Supplier is mandatory for user-facing copy regardless of target audience; Vendor/Seller are detected as terminology issues. Canonical Global Foundation now lives in global/astro-copy-global-foundation-v1.json; this file retains a temporary legacy global snapshot to avoid breaking existing plugin/extension consumers."
   },
   "global": {
     "principles": [
@@ -134,7 +134,7 @@
     "supplier": {
       "label": "Supplier",
       "audience": "External Supplier-facing product experiences; not automatically internal Admin flows.",
-      "status": "all nine Supplier guidelines approved for internal pilot by user after BPI discussion; not formal BPI policy",
+      "status": "All 13 Supplier guidelines are enabled for internal pilot by user decision; not formal BPI policy.",
       "reviewPolicy": {
         "activeWhen": "enabledForPilot = true AND reviewStatus = approved",
         "hold": "Do not treat hold, rejected or pending_confirmation guidelines as binding instructions.",
@@ -150,8 +150,8 @@
           "action": "Flag Vendor or Seller as a terminology issue and suggest Supplier. Never mark copy Keep/Sudah sesuai guideline when this issue remains. Retain original Current Copy until the user explicitly applies a suggestion.",
           "scopeNote": "Do not rename code identifiers, backend schema fields, proper external names, or underlying Figma layers; this rule is for reviewed/generated user-visible copy."
         },
-        "pilotApproval": "User approved enabling all nine Supplier guidelines for internal pilot on 29 Nov 2026 after BPI discussion. This overrides historical pending/hold flags for pilot use only; final BPI policy sign-off is not asserted.",
-        "glossaryApproval": "As of 1 Dec 2026, 11 of 12 glossary entries are approved for internal pilot by the user. e-Meterai stays needs_decision. Term approval does not validate unconfirmed business rules, document equivalence, abbreviation familiarity, thresholds, or workflow behavior; retain all applicability exceptions.",
+        "pilotApproval": "User approved the initial Supplier guideline set for internal pilot on 29 Nov 2026 after BPI discussion. Additional Supplier guidelines 10–13 were added and approved for internal pilot on 6 Dec 2026. Current active set: 13 guidelines. This is internal pilot approval only; formal BPI policy sign-off is not asserted.",
+        "glossaryApproval": "As of 6 Dec 2026, 13 of 14 glossary entries are approved for internal pilot. e-Meterai remains needs_decision. Term approval does not validate unconfirmed business rules, document equivalence, abbreviation familiarity, thresholds, or workflow behavior; retain all applicability exceptions.",
         "stampDutyTermPolicy": {
           "status": "active_supplier_pilot",
           "unresolvedTerm": "e-Meterai",
