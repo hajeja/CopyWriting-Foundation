@@ -5,7 +5,7 @@
     "version": "0.2.0-playbook-replacement",
     "status": "existing_internal_pilot_only",
     "source": "User-uploaded UX Writing Playbook (1)(1).zip (52 PDFs), 2026-11-26",
-    "note": "Replaces all earlier Buyer rules. Source content is historical, not formal current product/brand signoff."
+    "note": "LEGACY COMPATIBILITY ALIAS: this file's content and declared version match the canonical Buyer v0.2.0 Foundation at domains/buyer/buyer-guidelines-v0.2.0-playbook-replacement.json. Use the canonical v0.2.0 path for all new integrations. Replaces all earlier Buyer rules. Source content is historical, not formal current product/brand signoff."
   },
   "sharedGlobalFoundation": {
     "reference": "../../global/astro-copy-global-foundation-v1.json#global",
